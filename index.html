@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+
+<body style="font-family: Arial, sans-serif;">
+    <!-- Navbar -->
+
+    <nav>
+        <div class="left">
+            <a href="/">Ahmad Fikri</a>
+        </div>
+
+        <div class="right">
+            <a href="https://github.com/" target="_blank">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+
+            <a href="http://linkedin.com" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>Linkedin</span>
+            </a>
+
+            <a href="mailto:ahmmadfikri32@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Section 1:Hero -->
+        <section class="hero-section">
+            <div class="text">
+                <h2>Hi,I'm Fikri👤</h2>
+                <p>Saya sangat suka mempelajari hal baru dan sekarang saya belajar cara membuat Portfolio
+                    dengan benar,
+                    <br> dan saya sangat suka belajar membuat website dengan menggunakan <strong>HTML, CSS, dan
+                        JAVASCRIPT, </strong>
+                    <br>meskipun mempelajari semua itu sangatsulit akan tetapi semua itu sangat menyenangkan.
+                </p>
+
+                <div class="links">
+                    <a href="#skills">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Skills</span>
+                    </a>
+
+                    <a href="#testimony">
+                        <i class="fa-solid fa-pen"></i>
+                        <span>Testimony</span>
+                    </a>
+
+                    <a href="#contact">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="headshot">
+                <img src="foto_profil-removebg-preview.png" alt="Profil">
+            </div>
+        </section>
+
+        <!-- section 2: Skills -->
+        <section id="skills" class="skills-section">
+            <h3>Skills</h3>
+            <div class="text">
+                <p>Saya mempunyai skill dalam membuat website seperti pengguaan <strong>HTML, CSS, dan JS</strong>.
+                    Saya bisa <strong>HTML</strong>saya bisa membuat portfolio simple atau perkenalan diri dengan
+                    gampang
+                    dan juga jika menggunakan <strong>CSS</strong> saya bisa membuat portfolio yang saya bikin lebih
+                    menarik dan
+                    kebih bagus dari sebelumnya saat hanya memakai <strong>HTML</strong>.
+                    dan saya juga bisa memakai <strong>JS/SAVASCRIPT</strong>, dengan Javascript saya bisa membuat
+                    portfolio lebih hidup dan saya bisa memberikan animasi, fungsi Javascript adalah membuat website
+                    kamu lebih bagus dan lebih hidup.
+                </p>
+            </div>
+
+            <div class="cells">
+                <div class="cell">
+                    <img src="logo-html0.webp" alt="html">
+                    <span>HTML</span>
+                </div>
+
+                <div class="cell">
+                    <img src="logo-css0.webp" alt="css">
+                    <span>CSS</span>
+                </div>
+
+                <div class="cell">
+                    <img src="logo-js-simple.webp" alt="javascript">
+                    <span>Javascript</span>
+                </div>
+
+                <div class="cell">
+                    <img src="logo-node-js.webp" alt="">
+                    <span>Node.js</span>
+                </div>
+
+                <div class="cell">
+                    <img src="logo-react-js.webp" alt="">
+                    <span>React.js</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- section 3: Testimony -->
+        <section id="testimony" class="testimony-section">
+            <h3>Testimony</h3>
+
+            <div class="group">
+                <div class="person-detail">
+                    <img src="foto_profil-removebg-preview.png" alt="">
+                    <p>Fulan</p>
+                    <p>PT.Pertamina</p>
+                </div>
+
+                <div class="text">
+                    <p>Saya sangat senang dengan website Pertamina yang di buatkan dan di design oleh Ahmad Fikri
+                        <br>
+                        sangat bagus dan menarik perhatian orang yang ingin membayar atau membeli bensin dengan
+                        <br>
+                        online design nya sangat bagus dan fiturnya sangat banyak.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- section 4: contact -->
+        <section id="contact" class="contact-section">
+            <div class="group">
+                <div class="text">
+                    <p>Jika ingin mebuat website atau menambahkan fitur dan yang lainnya kalian bisa mengisi
+                        <br>
+                        Nomor atau Email anda yang terletak di bawah ini.
+                    </p>
+                </div>
+
+                <form>
+                    <label for="name">Nama</label>
+                    <input type="text" id="text" placeholder="Masukkan Nama...">
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="MAsukkan Email...">
+
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" cols="30" rows="10"
+                        placeholder="Masukkan Kebutuhan..."></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
